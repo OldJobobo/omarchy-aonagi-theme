@@ -26,7 +26,7 @@ local active_border_color = {
 }
 
 local inactive_border_color = "rgba(" .. colors.border .. "90)"
-local active_shadow_color = "rgba(" .. colors.magenta .. "4d)"
+local active_shadow_color = "rgba(" .. colors.magenta .. "30)"
 local inactive_shadow_color = "rgba(" .. colors.shadow .. "aa)"
 
 hl.config({

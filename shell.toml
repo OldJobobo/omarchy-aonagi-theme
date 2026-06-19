@@ -110,7 +110,7 @@ background-alpha          = 0.82
 text                      = "#b8f7f9"
 border                    = "#75c4f4"
 border-alpha              = 0.22
-border-width              = "1 0"
+border-width              = "0 0"
 scrim                     = "#160d3f"
 scrim-alpha               = 0.46
 selected-background       = "#75c4f4"
@@ -118,7 +118,7 @@ selected-background-alpha = 0.74
 selected-text             = "#160d3f"
 selected-border           = "#ff40c8"
 selected-border-alpha     = 0.92
-selected-border-width     = "0 0 2 0"
+selected-border-width     = "0 0 0 0"
 
 [menu]
 background                = "#24196a"
@@ -126,7 +126,7 @@ background-alpha          = 0.84
 text                      = "#b8f7f9"
 border                    = "#75c4f4"
 border-alpha              = 0.18
-border-width              = "1 0"
+border-width              = "0 0"
 scrim                     = "#160d3f"
 scrim-alpha               = 0.40
 selected-background       = "#75c4f4"
@@ -134,7 +134,7 @@ selected-background-alpha = 0.68
 selected-text             = "#160d3f"
 selected-border           = "#ff40c8"
 selected-border-alpha     = 0.86
-selected-border-width     = "0 0 2 0"
+selected-border-width     = "0 0 0 0"
 
 [polkit]
 background       = "#24196a"
