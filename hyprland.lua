@@ -31,8 +31,8 @@ local inactive_shadow_color = "rgba(" .. colors.shadow .. "aa)"
 
 hl.config({
 	general = {
-		gaps_in = 6,
-		gaps_out = 14,
+		gaps_in = 12,
+		gaps_out = 20,
 		border_size = 2,
 		resize_on_border = true,
 		allow_tearing = false,
