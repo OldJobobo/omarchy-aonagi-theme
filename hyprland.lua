@@ -70,7 +70,7 @@ hl.config({
 			popups = true,
 			input_methods = true,
 			new_optimizations = true,
-			brightness = 0.62,
+			brightness = 0.42,
 			contrast = 0.82,
 			vibrancy = 0.24,
 		},

@@ -1,70 +1,70 @@
 # Main background, empty for terminal default, need to be empty if you want transparent background
-theme[main_bg]="#312376"
+theme[main_bg]="#2a1c68"
 
 # Main text color
 theme[main_fg]="#86f3f5"
 
 # Title color for boxes
-theme[title]="#d084e7"
+theme[title]="#c0bdff"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#75c4f4"
+theme[hi_fg]="#f3f370"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#9368bf"
+theme[selected_bg]="#6a55d6"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#86f3f5"
+theme[selected_fg]="#e2fdff"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#9368bf"
+theme[inactive_fg]="#a39fe3"
 
 # Misc colors for processes box including mini cpu graphs, details memory graph and details status text
 theme[proc_misc]="#d084e7"
 
 # Box outline and divider line color
-theme[cpu_box]="#96f47c"
-theme[mem_box]="#96f47c"
+theme[cpu_box]="#75c4f4"
+theme[mem_box]="#d084e7"
 theme[net_box]="#96f47c"
-theme[proc_box]="#96f47c"
-theme[div_line]="#9368bf"
+theme[proc_box]="#f4c379"
+theme[div_line]="#4b3392"
 
 # Gradient for all meters and graphs
-theme[temp_start]="#75c4f4"
-theme[temp_mid]="#8488f5"
-theme[temp_end]="#96f47c"
+theme[temp_start]="#90d6ef"
+theme[temp_mid]="#f3f370"
+theme[temp_end]="#ff40c8"
 
 
 theme[cpu_start]="#75c4f4"
 theme[cpu_mid]="#8488f5"
-theme[cpu_end]="#96f47c"
+theme[cpu_end]="#efa8ff"
 
 
-theme[free_start]="#8488f5"
-theme[free_mid]="#f4c379"
-theme[free_end]="#f4c379"
+theme[free_start]="#6a55d6"
+theme[free_mid]="#75c4f4"
+theme[free_end]="#96f47c"
 
 
-theme[cached_start]="#f4c379"
-theme[cached_mid]="#f4c379"
-theme[cached_end]="#f4c379"
+theme[cached_start]="#4b3392"
+theme[cached_mid]="#8488f5"
+theme[cached_end]="#c0bdff"
 
 
 theme[available_start]="#75c4f4"
-theme[available_mid]="#75c4f4"
-theme[available_end]="#75c4f4"
+theme[available_mid]="#86f3f5"
+theme[available_end]="#cbeec4"
 
 
 theme[used_start]="#96f47c"
-theme[used_mid]="#96f47c"
-theme[used_end]="#96f47c"
+theme[used_mid]="#f3f370"
+theme[used_end]="#ff40c8"
 
 
-theme[download_start]="#f4c379"
-theme[download_mid]="#75c4f4"
-theme[download_end]="#8488f5"
+theme[download_start]="#75c4f4"
+theme[download_mid]="#8488f5"
+theme[download_end]="#d084e7"
 
 
-theme[upload_start]="#f4c379"
-theme[upload_mid]="#75c4f4"
-theme[upload_end]="#8488f5"
+theme[upload_start]="#ffd18a"
+theme[upload_mid]="#d084e7"
+theme[upload_end]="#ff40c8"
