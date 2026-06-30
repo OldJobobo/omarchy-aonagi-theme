@@ -4,15 +4,15 @@
 
 
 [window]
-opacity = 0.888
+opacity = 0.89
 
 [colors]
 [colors.primary]
-background = "#312376"
+background = "#302270"
 foreground = "#86f3f5"
 
 [colors.normal]
-black   = "#312376"
+black   = "#302270"
 red     = "#ff40c8"
 green   = "#96f47c"
 yellow  = "#f4c379"
@@ -32,7 +32,7 @@ cyan    = "#90d6ef"
 white   = "#b8f7f9"
 
 [colors.cursor]
-text   = "#312376"
+text   = "#302270"
 cursor = "#86f3f5"
 
 #   ______   __       ______                                       

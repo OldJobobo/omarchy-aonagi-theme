@@ -2,7 +2,7 @@
 -- Loaded by Omarchy with: require("omarchy.current.theme.hyprland")
 
 local colors = {
-	background = "312376",
+	background = "302270",
 	surface = "3a2b80",
 	surface_alt = "4c39a0",
 	border = "9368bf",
@@ -177,7 +177,7 @@ hl.window_rule({
 -- or app launch behavior.
 if o and o.window then
 	o.window({ tag = "default-opacity" }, { opacity = "0.96 0.88" })
-	o.window({ tag = "terminal" }, { tag = "-default-opacity", opacity = "0.94 0.84" })
+	o.window({ tag = "terminal" }, { tag = "-default-opacity", opacity = "0.95 0.86" })
 	o.window({ tag = "chromium-based-browser" }, { tag = "-default-opacity", opacity = "0.99 0.95" })
 	o.window({ tag = "firefox-based-browser" }, { tag = "-default-opacity", opacity = "0.99 0.95" })
 

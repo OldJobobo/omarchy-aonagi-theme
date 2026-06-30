@@ -8,8 +8,8 @@ return {
             transparent = false,
             colors = {
                 -- Background colors
-                bg = "#312376",
-                bg_dark = "#312376",
+                bg = "#302270",
+                bg_dark = "#302270",
                 bg_highlight = "#9368bf",
 
                 -- Foreground colors

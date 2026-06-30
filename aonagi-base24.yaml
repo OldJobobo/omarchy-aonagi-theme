@@ -6,7 +6,7 @@ variant: "dark"
 
 palette:
   # --- aonagi moonlit violet ramp ---
-  base00: "#312376" # Night Crossing - default background
+  base00: "#302270" # Night Crossing - default background
   base01: "#4b3392" # Violet Platform - lighter background
   base02: "#6a55d6" # Glass Wake      - selection background
   base03: "#9368bf" # Wisteria Rail   - comments / muted text

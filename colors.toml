@@ -1,7 +1,7 @@
 # Metadata reference
 # These Base24 slots document the canonical source palette. Current Omarchy
 # templates only use them if a template explicitly references {{ baseNN }}.
-base00 = "#312376" # Night Crossing - default background
+base00 = "#302270" # Night Crossing - default background
 base01 = "#4b3392" # Violet Platform - lighter background
 base02 = "#6a55d6" # Glass Wake      - selection background
 base03 = "#9368bf" # Wisteria Rail   - comments / muted text
@@ -30,9 +30,9 @@ base17 = "#efa8ff" # Dream Wisteria  - bright purple
 # Semantic keys consumed by the current Omarchy template renderer.
 mode = "dark"
 
-background = "#312376"
+background = "#302270"
 foreground = "#86f3f5"
-bg = "#312376"
+bg = "#302270"
 dark_bg = "#2a1c68"
 darker_bg = "#221653"
 lighter_bg = "#4b3392"
@@ -63,7 +63,7 @@ bright_purple = "#efa8ff"
 
 cursor = "#86f3f5"
 
-selection_foreground = "#312376"
+selection_foreground = "#302270"
 selection_background = "#8488f5"
 
 active_border_color = "#a39fe3"
@@ -71,7 +71,7 @@ active_tab_background = "#8488f5"
 
 # Legacy colors.toml keys
 # ANSI colorN entries are preserved from the original terminal/syntax palette.
-color0 = "#312376"
+color0 = "#302270"
 color1 = "#ff40c8"
 color2 = "#96f47c"
 color3 = "#f4c379"

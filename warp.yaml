@@ -1,13 +1,13 @@
 name: Aether
 accent: "#8488f5"
 cursor: "#8488f5"
-background: "#312376"
+background: "#302270"
 foreground: "#86f3f5"
 details: darker
 
 terminal_colors:
   normal:
-    black:   "#312376"
+    black:   "#302270"
     red:     "#ff40c8"
     green:   "#96f47c"
     yellow:  "#f4c379"

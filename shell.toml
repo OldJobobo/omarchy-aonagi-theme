@@ -7,19 +7,19 @@
 background       = "#17105a"
 background-alpha = 0.85
 text             = "#b8f7f9"
-active           = "#ff40c8"
+active           = "#75c4f4"
 scale-with-font  = true
 size-horizontal  = 25
 size-vertical    = 27
 
 [hyprland]
-active-border            = "rgb(75c4f4) rgb(ff40c8) rgb(f4c379) 42deg"
+active-border            = "rgb(75c4f4) rgb(8488f5) rgb(f4c379) 42deg"
 active-border-foreground = "rgb(b8f7f9) rgb(75c4f4) rgb(efa8ff) 42deg"
 
 [controls]
 normal-color        = "#86f3f5"
 normal-fill-alpha   = 0.020
-normal-border       = "#312376"
+normal-border       = "#302270"
 normal-border-width = "0 0 1 0"
 normal-border-alpha = 0.55
 
@@ -37,7 +37,7 @@ focus-border-alpha = 0.82
 
 selected-color        = "#160d3f"
 selected-fill-alpha   = 0.34
-selected-border       = "#ff40c8"
+selected-border       = "#f4c379"
 selected-border-width = "0 0 2 0"
 selected-border-alpha = 0.92
 
@@ -116,7 +116,7 @@ scrim-alpha               = 0.46
 selected-background       = "#75c4f4"
 selected-background-alpha = 0.74
 selected-text             = "#160d3f"
-selected-border           = "#ff40c8"
+selected-border           = "#f4c379"
 selected-border-alpha     = 0.92
 selected-border-width     = "0 0 0 0"
 
@@ -132,7 +132,7 @@ scrim-alpha               = 0.40
 selected-background       = "#75c4f4"
 selected-background-alpha = 0.68
 selected-text             = "#160d3f"
-selected-border           = "#ff40c8"
+selected-border           = "#f4c379"
 selected-border-alpha     = 0.86
 selected-border-width     = "0 0 0 0"
 
@@ -154,7 +154,7 @@ background-alpha = 0.72
 text             = "#b8f7f9"
 placeholder      = "#9368bf"
 text-error       = "#ff40c8"
-border           = "#312376"
+border           = "#302270"
 border-active    = "#f4c379"
 border-error     = "#ff40c8"
 border-alpha     = 0.88
