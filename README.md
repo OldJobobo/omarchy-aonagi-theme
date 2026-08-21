@@ -4,9 +4,7 @@ Aonagi is a moonlit cyan-violet theme built from deep rail-shadow surfaces, cool
 
 ## Preview
 
-![Aonagi moonlit rail-crossing visual anchor](backgrounds/00-moonlit-rail-crossing.jpg)
-
-The repository does not include a full desktop capture yet; the lead wallpaper above is the current visual anchor for the theme.
+![Aonagi desktop preview with Neovim, btop, Cava, and Splinterm](preview.png)
 
 ## Install
 
