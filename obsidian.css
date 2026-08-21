@@ -9,25 +9,25 @@
   --text-normal: #86f3f5;
 
   /* Selection colors */
-  --text-selection: #8488f5;
+  --text-selection: #898efa;
 
   /* Border color */
   --background-modifier-border: #9368bf;
 
   /* Semantic heading colors */
-  --text-title-h1: #ff40c8;
+  --text-title-h1: #ff50cf;
   --text-title-h2: #96f47c;
   --text-title-h3: #f3f370;
-  --text-title-h4: #8488f5;
+  --text-title-h4: #898efa;
   --text-title-h5: #d084e7;
   --text-title-h6: #d084e7;
 
   /* Links and accents */
-  --text-link: #8488f5;
-  --text-accent: #8488f5;
-  --text-accent-hover: #8488f5;
-  --interactive-accent: #8488f5;
-  --interactive-accent-hover: #8488f5;
+  --text-link: #898efa;
+  --text-accent: #898efa;
+  --text-accent-hover: #898efa;
+  --interactive-accent: #898efa;
+  --interactive-accent-hover: #898efa;
 
   /* Muted text */
   --text-muted: color-mix(in srgb, #86f3f5 70%, transparent);
@@ -37,18 +37,18 @@
   --code-normal: #75c4f4;
 
   /* Errors and success */
-  --text-error: #ff40c8;
-  --text-error-hover: #ff40c8;
+  --text-error: #ff50cf;
+  --text-error-hover: #ff50cf;
   --text-success: #96f47c;
 
   /* Tags */
   --tag-color: #75c4f4;
-  --tag-background: #9368bf;
+  --tag-background: #4b3392;
 
   /* Graph */
   --graph-line: #9368bf;
-  --graph-node: #8488f5;
-  --graph-node-focused: #8488f5;
+  --graph-node: #898efa;
+  --graph-node-focused: #898efa;
   --graph-node-tag: #75c4f4;
   --graph-node-attachment: #96f47c;
 }
@@ -67,12 +67,12 @@
 }
 
 /* Syntax highlighting */
-.cm-s-obsidian span.cm-keyword { color: #ff40c8; }
+.cm-s-obsidian span.cm-keyword { color: #ff50cf; }
 .cm-s-obsidian span.cm-string { color: #96f47c; }
 .cm-s-obsidian span.cm-number { color: #f3f370; }
-.cm-s-obsidian span.cm-comment { color: #9368bf; }
-.cm-s-obsidian span.cm-operator { color: #8488f5; }
-.cm-s-obsidian span.cm-def { color: #8488f5; }
+.cm-s-obsidian span.cm-comment { color: #aa8acf; }
+.cm-s-obsidian span.cm-operator { color: #898efa; }
+.cm-s-obsidian span.cm-def { color: #898efa; }
 
 /* Links */
 .markdown-rendered a {
@@ -81,7 +81,7 @@
 
 /* Blockquotes */
 .markdown-rendered blockquote {
-  border-left-color: #8488f5;
+  border-left-color: #898efa;
 }
 
 /* Active elements */

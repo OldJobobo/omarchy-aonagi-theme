@@ -8,21 +8,21 @@
 @define-color foreground #86f3f5;
 
 @define-color black #302270;
-@define-color red #ff40c8;
+@define-color red #ff50cf;
 @define-color green #96f47c;
-@define-color yellow #f4c379;
-@define-color blue #8488f5;
+@define-color yellow #f3f370;
+@define-color blue #898efa;
 @define-color magenta #d084e7;
 @define-color cyan #75c4f4;
 @define-color white #86f3f5;
-@define-color bright_black #9368bf;
+@define-color bright_black #aa8acf;
 @define-color bright_red #f589c6;
 @define-color bright_green #cbeec4;
-@define-color bright_yellow #f3f370;
-@define-color bright_blue #a39fe3;
+@define-color bright_yellow #fff3a6;
+@define-color bright_blue #c0bdff;
 @define-color bright_magenta #efa8ff;
 @define-color bright_cyan #90d6ef;
-@define-color bright_white #b8f7f9;
+@define-color bright_white #e2fdff;
 
 /* Adwaita Color Overrides */
 @define-color accent_bg_color @blue;

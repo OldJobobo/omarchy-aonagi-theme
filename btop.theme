@@ -32,11 +32,11 @@ theme[div_line]="#4b3392"
 # Gradient for all meters and graphs
 theme[temp_start]="#90d6ef"
 theme[temp_mid]="#f3f370"
-theme[temp_end]="#ff40c8"
+theme[temp_end]="#ff50cf"
 
 
 theme[cpu_start]="#75c4f4"
-theme[cpu_mid]="#8488f5"
+theme[cpu_mid]="#898efa"
 theme[cpu_end]="#efa8ff"
 
 
@@ -46,7 +46,7 @@ theme[free_end]="#96f47c"
 
 
 theme[cached_start]="#4b3392"
-theme[cached_mid]="#8488f5"
+theme[cached_mid]="#898efa"
 theme[cached_end]="#c0bdff"
 
 
@@ -57,14 +57,14 @@ theme[available_end]="#cbeec4"
 
 theme[used_start]="#96f47c"
 theme[used_mid]="#f3f370"
-theme[used_end]="#ff40c8"
+theme[used_end]="#ff50cf"
 
 
 theme[download_start]="#75c4f4"
-theme[download_mid]="#8488f5"
+theme[download_mid]="#898efa"
 theme[download_end]="#d084e7"
 
 
-theme[upload_start]="#ffd18a"
+theme[upload_start]="#fff3a6"
 theme[upload_mid]="#d084e7"
-theme[upload_end]="#ff40c8"
+theme[upload_end]="#ff50cf"

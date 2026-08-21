@@ -13,27 +13,31 @@ foreground = "#86f3f5"
 
 [colors.normal]
 black   = "#302270"
-red     = "#ff40c8"
+red     = "#ff50cf"
 green   = "#96f47c"
-yellow  = "#f4c379"
-blue    = "#8488f5"
+yellow  = "#f3f370"
+blue    = "#898efa"
 magenta = "#d084e7"
 cyan    = "#75c4f4"
 white   = "#86f3f5"
 
 [colors.bright]
-black   = "#9368bf"
+black   = "#aa8acf"
 red     = "#f589c6"
 green   = "#cbeec4"
-yellow  = "#f3f370"
-blue    = "#a39fe3"
+yellow  = "#fff3a6"
+blue    = "#c0bdff"
 magenta = "#efa8ff"
 cyan    = "#90d6ef"
-white   = "#b8f7f9"
+white   = "#e2fdff"
 
 [colors.cursor]
 text   = "#302270"
-cursor = "#86f3f5"
+cursor = "#e2fdff"
+
+[colors.selection]
+text       = "#221653"
+background = "#898efa"
 
 #   ______   __       ______                                       
 #  /_____/\ /_/\     /_____/\                                      

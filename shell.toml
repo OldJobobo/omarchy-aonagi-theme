@@ -13,7 +13,7 @@ size-horizontal  = 25
 size-vertical    = 27
 
 [hyprland]
-active-border            = "rgb(75c4f4) rgb(8488f5) rgb(f4c379) 42deg"
+active-border            = "rgb(75c4f4) rgb(898efa) rgb(f4c379) 42deg"
 active-border-foreground = "rgb(b8f7f9) rgb(75c4f4) rgb(efa8ff) 42deg"
 
 [controls]
@@ -99,7 +99,7 @@ border-alpha     = 0.64
 background       = "#24196a"
 background-alpha = 0.88
 text             = "#b8f7f9"
-border           = "rgb(ff40c8) rgb(f4c379) 90deg"
+border           = "rgb(ff50cf) rgb(f4c379) 90deg"
 border-alpha     = 0.82
 border-width     = "2 0 0 0"
 countdown        = "#75c4f4"
@@ -140,9 +140,9 @@ selected-border-width     = "0 0 0 0"
 background       = "#24196a"
 background-alpha = 0.94
 text             = "#b8f7f9"
-text-error       = "#ff40c8"
+text-error       = "#ff50cf"
 border           = "#f4c379"
-border-error     = "#ff40c8"
+border-error     = "#ff50cf"
 border-alpha     = 0.90
 scrim            = "#160d3f"
 scrim-alpha      = 0.58
@@ -152,11 +152,11 @@ accent           = "#75c4f4"
 background       = "#24196a"
 background-alpha = 0.72
 text             = "#b8f7f9"
-placeholder      = "#9368bf"
-text-error       = "#ff40c8"
+placeholder      = "#aa8acf"
+text-error       = "#ff50cf"
 border           = "#302270"
 border-active    = "#f4c379"
-border-error     = "#ff40c8"
+border-error     = "#ff50cf"
 border-alpha     = 0.88
 selection        = "#75c4f4"
 selection-alpha  = 0.48
