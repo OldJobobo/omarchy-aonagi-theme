@@ -28,6 +28,7 @@ local active_border_color = {
 local inactive_border_color = "rgba(" .. colors.border .. "90)"
 local active_shadow_color = "rgba(" .. colors.magenta .. "30)"
 local inactive_shadow_color = "rgba(" .. colors.shadow .. "aa)"
+local layer_blur_exclusions = "^(selection|.*(background|wallpaper|hot-zone|ghost|locator|dismiss).*)$"
 
 hl.config({
 	general = {
@@ -70,9 +71,11 @@ hl.config({
 			popups = true,
 			input_methods = true,
 			new_optimizations = true,
-			brightness = 0.42,
-			contrast = 0.82,
-			vibrancy = 0.24,
+			brightness = 0.86,
+			contrast = 0.90,
+			vibrancy = 0.16,
+			vibrancy_darkness = 0.72,
+			ignore_opacity = true,
 		},
 	},
 
@@ -131,6 +134,27 @@ hl.config({
 		enabled = true,
 		workspace_wraparound = true,
 	},
+})
+
+-- Blur layer-shell surfaces by default so installed plugins inherit Aonagi's
+-- moon-haze treatment without maintaining a namespace allowlist. The brighter
+-- blur basis preserves the bar/sidebar tone. Aonagi scrims top out at 0.58
+-- alpha while cards start at 0.72, so this threshold leaves scrims crisp.
+hl.layer_rule({
+	name = "aonagi-layer-blur",
+	match = { namespace = ".*" },
+	blur = true,
+	blur_popups = true,
+	ignore_alpha = 0.64,
+})
+
+-- Later matching rules win. Keep wallpaper, capture-selection, hot-zone,
+-- drag-preview, locator, and click-dismiss utility layers unblurred.
+hl.layer_rule({
+	name = "aonagi-layer-blur-exclusions",
+	match = { namespace = layer_blur_exclusions },
+	blur = false,
+	blur_popups = false,
 })
 
 -- Queen of Swords: sharp clarity. Ten of Wands: no ornamental burden.
