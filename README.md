@@ -54,3 +54,7 @@ Full-resolution originals are available in [`backgrounds/`](backgrounds/).
 - Neovim integration uses [`aether.nvim`](https://github.com/bjarneo/aether.nvim).
 - The Vencord integration uses [`base16-Discord`](https://github.com/imbypass/base16-Discord) by @bypass_.
 - Original source links for the bundled wallpaper imagery were not preserved in the repository metadata.
+
+## License
+
+The original theme configuration and code are available under the [MIT License](LICENSE). Bundled wallpaper artwork is excluded from that license pending confirmed source and licensing information.
