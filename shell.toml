@@ -35,7 +35,7 @@ focus-border       = "#f4c379"
 focus-border-width = "1 0"
 focus-border-alpha = 0.82
 
-selected-color        = "#160d3f"
+selected-color        = "#75c4f4"
 selected-fill-alpha   = 0.34
 selected-border       = "#f4c379"
 selected-border-width = "0 0 2 0"
